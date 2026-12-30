@@ -1,0 +1,96 @@
+=== STEP01 config ===
+git version 2.55.0.windows.3
+user.name=YunYou1128
+user.email=111219035+YunYou1128@users.noreply.github.com
+credential.https://github.com.helper=
+credential.https://github.com.helper=!'C:\Program Files\GitHub CLI\gh.exe' auth git-credential
+credential.https://gist.github.com.helper=
+credential.https://gist.github.com.helper=!'C:\Program Files\GitHub CLI\gh.exe' auth git-credential
+=== STEP02 init & first commit ===
+?? README.md
+A  README.md
+4fe8b90 docs: 初始化仓库并添加 README
+=== STEP03 status/diff/log ===
+ M README.md
+ README.md | 1 +
+ 1 file changed, 1 insertion(+)
+ README.md | 1 +
+ 1 file changed, 1 insertion(+)
+* 6e14fc7 feat: 添加 file2.txt
+* 4fe8b90 docs: 初始化仓库并添加 README
+6e14fc7 feat: 添加 file2.txt
+4fe8b90 docs: 初始化仓库并添加 README
+README.md
+file2.txt
+=== STEP04 reset/amend ===
+90c75ed docs: 小提交 3
+5fdd86f docs: 小提交 2
+d2effb7 docs: 小提交 1
+6e14fc7 feat: 添加 file2.txt
+4fe8b90 docs: 初始化仓库并添加 README
+after soft reset:
+5fdd86f docs: 小提交 2
+d2effb7 docs: 小提交 1
+6e14fc7 feat: 添加 file2.txt
+4fe8b90 docs: 初始化仓库并添加 README
+M  README.md
+HEAD is now at 4fe8b90 docs: 初始化仓库并添加 README
+after hard reset to 4fe8b904e8328f56c40dbce4758b9421c81bf532:
+4fe8b90 docs: 初始化仓库并添加 README
+cd0aa4d docs: 修正提交信息(amend)
+4fe8b90 docs: 初始化仓库并添加 README
+=== STEP05 branch ===
+* main
+README.md
+Deleted branch feature/login (was 5d24798).
+*   9d342e6 Merge branch 'feature/login'
+|\  
+| * 5d24798 feat: 添加登录模块说明
+* | 9b239b0 chore: 添加配置说明
+|/  
+* cd0aa4d docs: 修正提交信息(amend)
+* 4fe8b90 docs: 初始化仓库并添加 README
+=== STEP06 conflict ===
+Auto-merging README.md
+CONFLICT (content): Merge conflict in README.md
+Automatic merge failed; fix conflicts and then commit the result.
+UU README.md
+*   0dedbc5 merge: 解决 branch-b 合并冲突
+|\  
+| * ab5d0a0 docs(branch-b): 修改 README 首行
+* | 51eb6e0 docs(branch-a): 修改 README 首行
+|/  
+*   9d342e6 Merge branch 'feature/login'
+|\  
+| * 5d24798 feat: 添加登录模块说明
+* | 9b239b0 chore: 添加配置说明
+|/  
+* cd0aa4d docs: 修正提交信息(amend)
+* 4fe8b90 docs: 初始化仓库并添加 README
+=== STEP07 local remote ===
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+*   0dedbc5 merge: 解决 branch-b 合并冲突
+|\  
+| * ab5d0a0 docs(branch-b): 修改 README 首行
+* | 51eb6e0 docs(branch-a): 修改 README 首行
+|/  
+*   9d342e6 Merge branch 'feature/login'
+|\  
+| * 5d24798 feat: 添加登录模块说明
+* | 9b239b0 chore: 添加配置说明
+|/  
+* cd0aa4d docs: 修正提交信息(amend)
+* 4fe8b90 docs: 初始化仓库并添加 README
+=== STEP08 final log ===
+*   0dedbc5 (HEAD -> main, origin/main) merge: 解决 branch-b 合并冲突
+|\  
+| * ab5d0a0 (branch-b) docs(branch-b): 修改 README 首行
+* | 51eb6e0 (branch-a) docs(branch-a): 修改 README 首行
+|/  
+*   9d342e6 Merge branch 'feature/login'
+|\  
+| * 5d24798 feat: 添加登录模块说明
+* | 9b239b0 chore: 添加配置说明
+|/  
+* cd0aa4d docs: 修正提交信息(amend)
+* 4fe8b90 docs: 初始化仓库并添加 README
